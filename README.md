@@ -4,6 +4,8 @@ Tout ce qu'il faut pour refaire chez toi les bugs de la vidéo : **Mew dans ta c
 
 ▶️ **La vidéo :** https://youtu.be/-Jo2aZ1TC1E
 
+🔨 **Les codes cachés des autres jeux (Zelda, Blaster Master, Le Livre de la Jungle) :** https://github.com/lekasseurdejeu/codes-caches
+
 ## ⚠️ À lire avant de toucher à ta cartouche
 
 - **Ça efface ta sauvegarde pour toujours.** Prends une cartouche dont tu te fiches.
